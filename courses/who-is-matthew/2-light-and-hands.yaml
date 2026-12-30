@@ -1,0 +1,36 @@
+# Lesson 2, a week later. "first-look" and "sure-before" were collected in lesson 1.
+
+course: Who is Matthew?
+title: Light and hands
+
+activities:
+  - mine: What you thought last time
+    data: first-look
+
+  - slide: Follow the light, then the hands
+    image: calling-of-saint-matthew.jpg
+    alt: Five men at a table, two standing on the right
+    text: |
+      Where does the light come from, and who does it reach?
+      Three hands are pointing. At whom?
+
+  - mark: Look again. Which one is Matthew?
+    id: second-look
+    image: calling-of-saint-matthew.jpg
+    alt: Five men at a table, two standing on the right
+    comment: What convinced you, or changed your mind?
+
+  - choice: How sure are you now?
+    id: sure-after
+    options: [Very sure, Quite sure, Just guessing]
+
+  - picture: Before and after
+    data: [first-look, second-look]
+
+  - compare: Are we more sure than before?
+    data: [sure-before, sure-after]
+
+  - slide: Scholars disagree too
+    text: |
+      For most, Matthew is the bearded man, pointing at himself.
+      For others he is the young man with his head down, and the bearded man is pointing at him.

@@ -1,0 +1,5 @@
+.class-words { font: 26px/1.9 system-ui, sans-serif; color: #14184d; padding: 16px; }
+.class-words .question { font-weight: 700; margin: 0 0 12px; }
+.class-words .chosen { padding: 2px 6px; border-radius: 4px; }
+.class-words sup { margin-left: 3px; font-size: 0.6em; font-weight: 700; }
+.class-words .total { font-size: 18px; }

@@ -1,0 +1,28 @@
+# Lesson 1. The class looks before knowing: first impressions become data.
+# Every activity starts with its type (slide, mark, choice, picture, bars...) followed by its title.
+# An activity that collects answers has an id: later activities use it to find the answers again.
+
+course: Who is Matthew?
+title: First look
+
+activities:
+  - slide: A call in a dark room
+    image: calling-of-saint-matthew.jpg
+    alt: Five men at a table, two standing on the right
+    text: >
+      Caravaggio painted this around 1600.
+      Christ, on the right, is calling Matthew,
+      a tax collector.
+
+  - mark: Which one is Matthew?
+    id: first-look
+    image: calling-of-saint-matthew.jpg
+    alt: Five men at a table, two standing on the right
+    comment: Which clue made you choose him?
+
+  - choice: How sure are you?
+    id: sure-before
+    options: [Very sure, Quite sure, Just guessing]
+
+  - picture: Where we looked
+    data: first-look

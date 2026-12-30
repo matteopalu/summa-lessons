@@ -1,0 +1,16 @@
+course: Bean plants
+title: One week later
+
+activities:
+  - number: How tall is it now?
+    id: height-week-2
+    unit: cm
+    min: 0
+    max: 200
+
+  - mine: Your plant, week by week
+    data: [height-week-1, height-week-2]
+
+  - compare: How much have we grown?
+    data: [height-week-1, height-week-2]
+    groups: [5, 10, 15]

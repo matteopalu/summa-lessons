@@ -1,0 +1,14 @@
+{
+  "title": "Open words",
+  "machineName": "H5P.OpenWords",
+  "majorVersion": 1,
+  "minorVersion": 0,
+  "patchVersion": 0,
+  "runnable": 1,
+  "author": "Matteo Palù",
+  "license": "GPL-3.0-or-later",
+  "embedTypes": ["div", "iframe"],
+  "coreApi": { "majorVersion": 1, "minorVersion": 24 },
+  "preloadedJs": [{ "path": "open-words.js" }],
+  "preloadedCss": [{ "path": "open-words.css" }]
+}

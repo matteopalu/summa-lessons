@@ -1,0 +1,160 @@
+/* © 2026 Matteo Palù. AGPL-3.0-or-later, with the additional term in NOTICE. */
+/* The contents of an activity. Sizes are in em, so the board and its preview only change the font size. */
+.slide-text {
+  max-width: 34em;
+  font-size: 1.25em;
+  white-space: pre-line;
+}
+
+.source {
+  color: var(--c-soft);
+  font-size: max(0.75em, 14px);
+  font-weight: 400;
+}
+
+.bars {
+  display: grid;
+  gap: 0.7em;
+}
+
+.bars > li {
+  display: grid;
+  grid-template-columns: minmax(5em, 9em) 1fr;
+  align-items: center;
+  gap: 1em;
+}
+
+.bar-rows {
+  display: grid;
+  gap: 4px;
+}
+
+.bar-row {
+  display: grid;
+  grid-template-columns: 1fr 3em;
+  align-items: center;
+  gap: 1em;
+}
+
+.bar {
+  display: block;
+  height: 2em;
+  min-width: 2px;
+  transition: width 400ms ease-out;
+}
+
+.bar--last {
+  background: var(--c-action);
+}
+
+/* With two sets of data the first is hatched and the second is full: the difference is not only colour. */
+.bar--first {
+  border: 2px solid var(--c-action);
+  background: repeating-linear-gradient(135deg, transparent 0 5px, var(--c-border) 5px 6.5px);
+}
+
+.bar-value {
+  font-size: 1.3em;
+  font-weight: 700;
+}
+
+.bars--pairs .bar {
+  height: 1.15em;
+}
+
+.bars--pairs .bar-value {
+  font-size: 1em;
+}
+
+/* An image and the points on it. Yellow with a dark edge: visible on dark and light images. */
+.picture {
+  position: relative;
+  align-self: start;
+  width: 100%;
+}
+
+.picture img {
+  display: block;
+  width: 100%;
+}
+
+.point {
+  position: absolute;
+  width: 3.4%;
+  aspect-ratio: 1;
+  border: 1.5px solid var(--c-ink);
+  border-radius: 50%;
+  background: #ffd84d;
+  transform: translate(-50%, -50%);
+}
+
+.picture-pair {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.4em;
+}
+
+.picture-pair figure {
+  margin: 0;
+}
+
+.picture-pair figcaption {
+  margin-bottom: 0.4em;
+}
+
+.mark {
+  display: grid;
+  gap: 18px;
+  justify-items: start;
+}
+
+.mark label {
+  width: 100%;
+}
+
+.mark .picture {
+  cursor: crosshair;
+  touch-action: manipulation;
+}
+
+.own-comment {
+  display: block;
+  margin: 0.2em 0 0.7em;
+  font-size: 0.6em;
+  line-height: 1.25;
+}
+
+.legend {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+}
+
+.key {
+  width: 1.4em;
+  height: 1em;
+}
+
+.key:not(:first-child) {
+  margin-left: 1.2em;
+}
+
+.mine {
+  display: grid;
+  gap: 1.8em;
+}
+
+.mine dd {
+  font-size: 2.6em;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.count {
+  font-size: 1.25em;
+}
+
+.count strong {
+  font-size: 3.6em;
+  line-height: 1;
+}

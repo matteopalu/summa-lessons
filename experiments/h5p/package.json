@@ -1,0 +1,21 @@
+{
+  "name": "summa-h5p-test",
+  "private": true,
+  "version": "0.0.1",
+  "description": "A small test: an H5P module without a right answer passes its answers to a second H5P module.",
+  "license": "GPL-3.0-or-later",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node check.js"
+  },
+  "engines": {
+    "node": ">=22.9"
+  },
+  "dependencies": {
+    "h5p-standalone": "^3.8.2"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^26.3.0"
+  }
+}

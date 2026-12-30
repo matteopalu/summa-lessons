@@ -1,0 +1,24 @@
+Summa
+Copyright (C) 2026 Matteo Palù
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU Affero General Public License as published by the Free
+Software Foundation, either version 3 of the License, or (at your option) any
+later version. It is distributed WITHOUT ANY WARRANTY. The full text is in the
+file LICENSE.
+
+ADDITIONAL TERM, under section 7(b) of the GNU Affero General Public License
+
+Copies and modified versions of this program must preserve the author
+attribution "Created by Matteo Palù":
+
+- in this file, and
+- in the Appropriate Legal Notices shown by the program's interface, which in
+  the original version are on the page /about, linked from the start page and
+  from the teacher's pages.
+
+A modified version must also say that it has been modified (section 5(a)). It
+may add the names of its own authors.
+
+This term covers the files of the program. The lessons in courses/ have their
+own licence, stated in courses/README.md.

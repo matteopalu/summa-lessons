@@ -1,0 +1,12 @@
+[
+  { "name": "question", "type": "text", "label": "Question" },
+  { "name": "text", "type": "text", "widget": "textarea", "label": "Text" },
+  {
+    "name": "answers",
+    "type": "list",
+    "label": "Answers of the class",
+    "entity": "answer",
+    "optional": true,
+    "field": { "name": "answer", "type": "text", "label": "Positions of the chosen words, separated by [,]" }
+  }
+]

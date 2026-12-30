@@ -1,0 +1,341 @@
+/* © 2026 Matteo Palù. AGPL-3.0-or-later, with the additional term in NOTICE. */
+.message,
+.student {
+  min-height: 100dvh;
+  padding: clamp(24px, 6vw, 80px);
+}
+
+.message h1,
+.student h1 {
+  max-width: 16em;
+  margin-bottom: 0.6em;
+  font-size: var(--fs-title);
+}
+
+.where {
+  margin-bottom: 1.4em;
+  color: var(--c-soft);
+}
+
+.activity {
+  max-width: 860px;
+  display: grid;
+  gap: 24px;
+}
+
+.student .activity h1 {
+  margin-bottom: 0.2em;
+}
+
+.message p + p {
+  margin-top: 1em;
+}
+
+.show-here {
+  justify-self: start;
+}
+
+.about-link {
+  margin-top: 72px;
+  font-size: max(0.8em, 14px);
+}
+
+.message + .about-link {
+  position: absolute;
+  bottom: 28px;
+  left: clamp(24px, 6vw, 80px);
+}
+
+.status-line {
+  min-height: 1.4em;
+  color: var(--c-soft);
+}
+
+.names {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.offline {
+  padding: 12px clamp(24px, 6vw, 80px);
+  background: var(--c-over);
+  color: var(--c-bg);
+}
+
+.login {
+  display: grid;
+  gap: 20px;
+  justify-items: start;
+  width: min(360px, 100%);
+  margin-bottom: 16px;
+}
+
+.names .choice {
+  min-height: 48px;
+  padding: 8px 14px;
+  font-size: 1.15rem;
+}
+
+/* Board */
+.board {
+  display: grid;
+  align-content: start;
+  gap: 1.1em;
+}
+
+.board .where {
+  margin: 0;
+}
+
+.board h2 {
+  font-size: 2.6em;
+}
+
+.board-link {
+  font-size: 1.6em;
+  overflow-wrap: anywhere;
+}
+
+.board-screen {
+  min-height: 100dvh;
+  padding: 5vw 6vw;
+  font-size: clamp(18px, 1.9vw, 38px);
+}
+
+/* With an image, the words stay on the left and the image takes the full height on the right. */
+.board--picture {
+  grid-template-columns: 1fr minmax(0, 1.15fr);
+  grid-template-rows: repeat(5, auto) 1fr;
+  column-gap: 2.4em;
+}
+
+.board--picture > * {
+  grid-column: 1;
+}
+
+.board--picture > .picture {
+  grid-column: 2;
+  grid-row: 1 / -1;
+}
+
+.board-screen .picture-pair {
+  max-width: calc((100dvh - 10vw - 7em) * 2.1);
+}
+
+.board-screen .board--picture > .picture {
+  max-width: calc(100dvh - 10vw);
+}
+
+/* Console */
+.home,
+.console {
+  padding: 32px clamp(20px, 3vw, 48px);
+}
+
+.home h1 {
+  margin-bottom: 40px;
+  font-size: var(--fs-title);
+}
+
+.home-columns {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 64px;
+}
+
+.home h2 {
+  margin-bottom: 20px;
+}
+
+.class-list li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  padding: 14px 0;
+  border-top: 1px solid var(--c-line);
+}
+
+.class-list a {
+  font-size: var(--fs-lead);
+  font-weight: 700;
+}
+
+.class-list .source {
+  grid-row: 2;
+}
+
+.class-list strong {
+  font-size: var(--fs-lead);
+}
+
+.row-tools {
+  grid-area: 1 / 2 / span 2;
+}
+
+.samples {
+  margin-top: 56px;
+}
+
+.tabs {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 28px;
+}
+
+.tabs [aria-current] {
+  color: var(--c-ink);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.course-errors {
+  margin-top: 32px;
+  color: var(--c-over);
+}
+
+.new-class {
+  display: grid;
+  align-content: start;
+  justify-items: start;
+  gap: 18px;
+}
+
+.new-class label {
+  width: 100%;
+}
+
+.console {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 28px 48px;
+}
+
+.console header {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 12px 24px;
+}
+
+.console header .button {
+  margin-left: auto;
+}
+
+.console > .offline {
+  grid-column: 1 / -1;
+  padding: 12px 20px;
+}
+
+.lessons {
+  display: grid;
+  align-content: start;
+  gap: 24px;
+}
+
+.lessons > li {
+  display: grid;
+  justify-items: start;
+  gap: 10px;
+  padding-top: 14px;
+  border-top: 1px solid var(--c-line);
+}
+
+.lessons > .is-live {
+  border-top: 3px solid var(--c-action);
+}
+
+.lessons h2 {
+  font-size: 22px;
+}
+
+.steps {
+  width: 100%;
+}
+
+.steps button {
+  display: grid;
+  width: 100%;
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  line-height: 1.25;
+  text-align: left;
+  cursor: pointer;
+}
+
+.steps button:hover {
+  background: var(--c-tint);
+}
+
+.steps [aria-current] {
+  background: var(--c-tint);
+  box-shadow: inset 4px 0 0 var(--c-action);
+  font-weight: 700;
+}
+
+.now {
+  display: grid;
+  align-content: start;
+  gap: 20px;
+}
+
+.preview {
+  min-height: 480px;
+  padding: 28px 32px;
+  border: 1.5px solid var(--c-border);
+  font-size: 17px;
+}
+
+.commands {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.clues summary {
+  color: var(--c-soft);
+  cursor: pointer;
+}
+
+.clues li {
+  max-width: 44em;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--c-line);
+}
+
+.students {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(124px, 1fr));
+  gap: 8px;
+}
+
+.students li {
+  position: relative;
+  display: grid;
+  padding: 8px 12px;
+  border: 1.5px solid var(--c-line);
+  border-radius: 8px;
+}
+
+.students .has-answered {
+  border-color: var(--c-action);
+  background: var(--c-tint);
+  font-weight: 700;
+}
+
+.students .button {
+  position: absolute;
+  inset: 0 0 auto auto;
+  min-height: 32px;
+}
+
+@media (max-width: 900px) {
+  .home-columns,
+  .console {
+    grid-template-columns: 1fr;
+  }
+}

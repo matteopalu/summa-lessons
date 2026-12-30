@@ -1,0 +1,16 @@
+course: Bean plants
+title: First measure
+
+activities:
+  - slide: Measure your plant
+    text: From the soil to the highest leaf, in centimetres.
+
+  - number: How tall is your plant?
+    id: height-week-1
+    unit: cm
+    min: 0
+    max: 200
+
+  - bars: Our plants today
+    data: height-week-1
+    groups: [5, 10, 15]

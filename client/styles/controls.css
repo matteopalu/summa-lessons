@@ -1,0 +1,139 @@
+/* © 2026 Matteo Palù. AGPL-3.0-or-later, with the additional term in NOTICE. */
+.button {
+  min-height: 44px;
+  padding: 8px 20px;
+  border: 1.5px solid var(--c-action);
+  border-radius: 999px;
+  background: var(--c-bg);
+  color: var(--c-action);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+a.button {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.button--off {
+  display: inline-flex;
+  align-items: center;
+  border-color: var(--c-line);
+  color: var(--c-soft);
+  cursor: default;
+}
+
+.button:hover {
+  background: var(--c-tint);
+}
+
+.button--main {
+  min-height: 56px;
+  padding: 12px 36px;
+  background: var(--c-action);
+  color: var(--c-bg);
+}
+
+.button--main:hover {
+  background: var(--c-action-hover);
+}
+
+.button--light {
+  border-color: transparent;
+  padding: 8px 10px;
+  font-size: var(--fs-small);
+}
+
+.button:disabled {
+  border-color: var(--c-line);
+  background: var(--c-bg);
+  color: var(--c-soft);
+  cursor: not-allowed;
+}
+
+.field {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px 14px;
+  border: 1.5px solid var(--c-border);
+  border-radius: 12px;
+  background: var(--c-bg);
+}
+
+/* A choice. When it is chosen, its mark, its edge and its weight change: never the colour alone. */
+.choices {
+  display: grid;
+  gap: 12px;
+  max-width: 640px;
+}
+
+.choice {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 60px;
+  padding: 12px 20px;
+  border: 1.5px solid var(--c-border);
+  border-radius: 12px;
+  background: var(--c-bg);
+  font-size: var(--fs-lead);
+  text-align: left;
+  cursor: pointer;
+}
+
+.choice:hover:not(:disabled) {
+  border-color: var(--c-ink);
+  background: var(--c-tint);
+}
+
+.choice:disabled {
+  border-color: var(--c-line);
+  color: var(--c-soft);
+  text-decoration: line-through;
+  cursor: not-allowed;
+}
+
+.choice-mark {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  border: 2px solid var(--c-border);
+  border-radius: 50%;
+}
+
+.choice[aria-pressed='true'] {
+  border-color: var(--c-action);
+  box-shadow: inset 0 0 0 1.5px var(--c-action);
+  background: var(--c-tint);
+  font-weight: 700;
+}
+
+.choice[aria-pressed='true'] .choice-mark {
+  border: 7px solid var(--c-action);
+}
+
+.number {
+  display: grid;
+  gap: 16px;
+  justify-items: start;
+}
+
+.number label {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  font-size: var(--fs-lead);
+}
+
+.number input {
+  width: 3.2em;
+  padding: 0 8px;
+  border: 0;
+  border-bottom: 3px solid var(--c-action);
+  border-radius: 6px 6px 0 0;
+  background: var(--c-tint);
+  font-size: 72px;
+  font-weight: 700;
+}

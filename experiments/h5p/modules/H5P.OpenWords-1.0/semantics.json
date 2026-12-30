@@ -1,0 +1,4 @@
+[
+  { "name": "question", "type": "text", "label": "Question" },
+  { "name": "text", "type": "text", "widget": "textarea", "label": "Text", "description": "Students choose one or more words. There is no right answer." }
+]

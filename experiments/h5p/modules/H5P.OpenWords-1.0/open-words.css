@@ -1,0 +1,5 @@
+.open-words, .class-words { font: 20px/1.6 system-ui, sans-serif; color: #14184d; padding: 16px; }
+.open-words .question, .class-words .question { font-weight: 700; margin: 0 0 12px; }
+.open-words .word { font: inherit; color: inherit; background: none; border: 0; border-bottom: 2px solid #cdd3ee; padding: 2px 4px; cursor: pointer; }
+.open-words .word[aria-pressed='true'] { background: #1f2d9c; color: #fff; }
+.open-words .send { font: inherit; font-weight: 700; margin-top: 16px; padding: 8px 24px; border: 2px solid #1f2d9c; border-radius: 99px; background: #fff; color: #1f2d9c; cursor: pointer; }
